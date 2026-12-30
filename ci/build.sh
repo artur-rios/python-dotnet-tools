@@ -22,9 +22,9 @@ BUILD_VERSION=1.6.1
 # renovate: datasource=pypi depName=pytest
 PYTEST_VERSION=9.2.0
 # renovate: datasource=pypi depName=coverage
-COVERAGE_VERSION=7.13.1
+COVERAGE_VERSION=7.18.1
 # renovate: datasource=nuget depName=dotnet-reportgenerator-globaltool
-REPORTGENERATOR_VERSION=5.5.12
+REPORTGENERATOR_VERSION=5.6.5
 
 export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_SKIP_FIRST_TIME_EXPERIENCE=1
 
